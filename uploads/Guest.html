@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>One Music – Guest</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0f0f0f;
+            color: #fff;
+        }
+
+        header {
+            background: #111;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #222;
+        }
+
+        header h1 {
+            color: #1db954;
+        }
+
+        .auth-buttons a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 15px;
+            padding: 8px 18px;
+            border-radius: 20px;
+        }
+
+        .login {
+            border: 1px solid #1db954;
+        }
+
+        .signup {
+            background: #1db954;
+            color: #000;
+        }
+
+        .hero {
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            color: #bbb;
+        }
+
+        .song-list {
+            padding: 20px 40px;
+        }
+
+        .song {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #181818;
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+        }
+
+        .song button {
+            background: #1db954;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .song button:hover {
+            opacity: 0.8;
+        }
+
+        .guest-warning {
+            text-align: center;
+            padding: 30px;
+            color: #aaa;
+        }
+
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 15px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>One Music</h1>
+    <div class="auth-buttons">
+        <a href="login.php" class="login">Login</a>
+        <a href="signup.php" class="signup">Sign Up</a>
+    </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+    <h2>Music for Everyone</h2>
+    <p>Listen to previews. Login to unlock full experience.</p>
+</section>
+
+<!-- Songs -->
+<section class="song-list">
+    <h3>Trending Songs</h3>
+
+    <div class="song">
+        <span>🎵 Night Vibes</span>
+        <button onclick="playPreview()">Play Preview</button>
+    </div>
+
+    <div class="song">
+        <span>🎵 Party Anthem</span>
+        <button onclick="playPreview()">Play Preview</button>
+    </div>
+
+    <div class="song">
+        <span>🎵 Chill Beats</span>
+        <button onclick="playPreview()">Play Preview</button>
+    </div>
+</section>
+
+<!-- Guest Info -->
+<div class="guest-warning">
+    ⚠ You are using One Music as a Guest.  
+    <br>
+    Login or Sign Up to enjoy full songs, downloads & playlists.
+</div>
+
+<!-- Footer -->
+<footer>
+    © 2025 One Music. All rights reserved.
+</footer>
+
+<!-- JavaScript -->
+<script>
+    function playPreview() {
+        alert("Guest users can listen to only 30 seconds preview.\nLogin to enjoy full song 🎶");
+    }
+</script>
+
+</body>
+</html>
